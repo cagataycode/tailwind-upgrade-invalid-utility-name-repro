@@ -1,0 +1,10 @@
+{
+  "name": "repro-upgrade-capital-class-crash",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i src/input.css -o dist/output.css"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.19"
+  }
+}
